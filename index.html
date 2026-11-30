@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- HTML = die STRUKTUR der Seite: welche Elemente gibt es? -->
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meine To-do-Liste</title>
+  <!-- CSS-Datei einbinden: sorgt für das Aussehen -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="karte">
+    <h1>Meine To-do-Liste</h1>
+
+    <!-- Formular zum Hinzufügen neuer Aufgaben -->
+    <form id="formular">
+      <input id="eingabe" type="text" placeholder="Neue Aufgabe …" autocomplete="off" required />
+      <button type="submit">Hinzufügen</button>
+    </form>
+
+    <!-- Hier fügt JavaScript die Aufgaben ein -->
+    <ul id="liste"></ul>
+
+    <footer>
+      <span id="zaehler"></span>
+      <button id="erledigte-loeschen" class="link">Erledigte entfernen</button>
+    </footer>
+  </main>
+
+  <!-- JavaScript-Datei einbinden: sorgt für das Verhalten -->
+  <script src="app.js"></script>
+</body>
+</html>
